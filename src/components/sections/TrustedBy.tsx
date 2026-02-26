@@ -8,15 +8,6 @@ export default function TrustedBy() {
 
   return (
     <section className="relative bg-sky-50 py-12 md:py-16">
-      {/* Grid pattern */}
-      <div 
-        className="absolute inset-0 opacity-[0.03]"
-        style={{
-          backgroundImage: `linear-gradient(#003087 1px, transparent 1px), linear-gradient(90deg, #003087 1px, transparent 1px)`,
-          backgroundSize: "40px 40px",
-        }}
-      />
-
       <div ref={ref} className="relative mx-auto max-w-7xl px-6">
         {/* Stats - Paper/tape style */}
         <div className="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">

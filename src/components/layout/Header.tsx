@@ -42,21 +42,21 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 bg-sky-50/80 border-b border-sky-100">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-        {/* Logo: XPayments - larger, enhanced styling */}
+        {/* Logo: PayHunt */}
         <Link href="/" className="group flex items-center transition-all duration-200 hover:opacity-95 hover:scale-[1.02]">
           <Image
-            src="/logo.png?v=3"
-            alt="XPayments"
-            width={210}
-            height={64}
+            src="/logo.svg"
+            alt="PayHunt"
+            width={260}
+            height={80}
             quality={100}
-            className="h-16 w-auto object-contain drop-shadow-sm"
+            className="h-20 w-auto object-contain drop-shadow-sm"
             priority
           />
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex md:items-center md:gap-8">
+        <div className="hidden md:flex md:items-center md:gap-12">
           <div
             className="relative"
             onMouseEnter={() => setOpenDropdown("products")}

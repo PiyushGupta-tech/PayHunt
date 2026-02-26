@@ -12,13 +12,13 @@ export default function Testimonials() {
     <section className="bg-gradient-to-b from-gray-50 to-white py-24 md:py-32">
       <div ref={ref} className="mx-auto max-w-7xl px-6">
         <p className="text-center text-sm font-semibold uppercase tracking-wider text-primary">
-          Trusted by the best — XPayments
+          Trusted by the best — PayHunt
         </p>
         <h2 className="mt-4 text-center text-3xl font-bold text-gray-900 md:text-4xl">
           The Wall of Words
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-center text-gray-600">
-          What leading businesses say about XPayments
+          What leading businesses say about PayHunt
         </p>
         <div className="mt-16">
           <div className={`mx-auto max-w-4xl rounded-2xl border border-gray-200 bg-white p-8 shadow-card transition-all duration-500 ease-out hover:shadow-xl hover:border-primary/10 md:p-12 ${isInView ? "opacity-100 scale-100 translate-y-0" : "opacity-0 scale-95 translate-y-6"}`}>

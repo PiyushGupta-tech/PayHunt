@@ -7,15 +7,6 @@ export default function Hero() {
   const { ref, isInView } = useScrollReveal(0.1, "0px 0px -40px 0px", true);
   return (
     <section className="relative bg-sky-50">
-      {/* Subtle grid pattern */}
-      <div 
-        className="absolute inset-0 opacity-[0.03]"
-        style={{
-          backgroundImage: `linear-gradient(#003087 1px, transparent 1px), linear-gradient(90deg, #003087 1px, transparent 1px)`,
-          backgroundSize: "40px 40px",
-        }}
-      />
-
       <div
         ref={ref}
         className="relative mx-auto max-w-7xl px-6 py-12 md:py-20 transition-all duration-700 ease-out"

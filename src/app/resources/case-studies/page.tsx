@@ -1,8 +1,8 @@
 import Link from "next/link";
 
 const studies = [
-  { company: "Swiggy", quote: "Our teams have always worked together to achieve a better payment experience. XPayments conversion rates are a benchmark for the industry.", author: "Director Finance, Swiggy", metric: "20% lift in payment success" },
-  { company: "Bigbasket", quote: "XPayments has been more of a partner than just a vendor. The breadth of knowledge in the payments space has been impressive.", author: "Product, Bigbasket", metric: "Streamlined integrations" },
+  { company: "Swiggy", quote: "Our teams have always worked together to achieve a better payment experience. PayHunt conversion rates are a benchmark for the industry.", author: "Director Finance, Swiggy", metric: "20% lift in payment success" },
+  { company: "Bigbasket", quote: "PayHunt has been more of a partner than just a vendor. The breadth of knowledge in the payments space has been impressive.", author: "Product, Bigbasket", metric: "Streamlined integrations" },
   { company: "TataCliq", quote: "A range of payment solutions with ease of integration. Seamless & choiceful payment options for our customers.", author: "Head of Payments Products, TataCliq", metric: "Native checkout experience" },
 ];
 
@@ -12,7 +12,7 @@ export default function CaseStudiesPage() {
       <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
         <h1 className="text-4xl font-bold text-gray-900 md:text-5xl">Case Studies</h1>
         <p className="mt-6 max-w-3xl text-xl text-gray-600">
-          Learn how leading businesses use XPayments to drive payment success and grow revenue.
+          Learn how leading businesses use PayHunt to drive payment success and grow revenue.
         </p>
 
         <div className="mt-16 space-y-12">

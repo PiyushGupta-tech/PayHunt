@@ -85,7 +85,7 @@ export const footerLinks = {
 export const stats = [
   { value: "50 Mn+", label: "Transactions processed every day" },
   { value: "99.5%", label: "Uptime best in class" },
-  { value: "5 Mn+", label: "App Installs with XPayments SDKs" },
+  { value: "5 Mn+", label: "App Installs with PayHunt SDKs" },
   { value: "18.25 Bn", label: "Annual TPV" },
 ];
 
@@ -125,17 +125,17 @@ export const productsOverview = [
 export const testimonials = [
   {
     quote:
-      "We admire XPayments for its great UI and consistent experience across our Web, Android, and iOS platforms!",
+      "We admire PayHunt for its great UI and consistent experience across our Web, Android, and iOS platforms!",
     author: "Director of Growth, Travclan",
   },
   {
     quote:
-      "XPayments has been more of a partner than just a vendor. The breadth of knowledge in the payments space has been impressive!",
+      "PayHunt has been more of a partner than just a vendor. The breadth of knowledge in the payments space has been impressive!",
     author: "Product, Bigbasket",
   },
   {
     quote:
-      "Our teams have always worked together to achieve a better payment experience. XPayments conversion rates are a benchmark for the industry.",
+      "Our teams have always worked together to achieve a better payment experience. PayHunt conversion rates are a benchmark for the industry.",
     author: "Director Finance, Swiggy",
   },
   {
@@ -150,7 +150,7 @@ export const testimonials = [
   },
   {
     quote:
-      "XPayments continues to offer a range of payment solutions with ease of integration which helps us provide seamless & choiceful payment options to our customers.",
+      "PayHunt continues to offer a range of payment solutions with ease of integration which helps us provide seamless & choiceful payment options to our customers.",
     author: "Head of Payments Products, TataCliq",
   },
 ];

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="phGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#42A5F5"/>
+      <stop offset="50%" stop-color="#2196F3"/>
+      <stop offset="100%" stop-color="#1976D2"/>
+    </linearGradient>
+  </defs>
+  <!-- Pay - rounded rect -->
+  <rect x="16" y="44" width="48" height="40" rx="12" ry="12" fill="url(#phGrad)"/>
+  <text x="40" y="72" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="white" text-anchor="middle">Pay</text>
+  <!-- Hunt -->
+  <text x="72" y="74" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="26" font-weight="700" fill="url(#phGrad)">Hunt</text>
+</svg>

@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function EnterprisePage() {
   return (
     <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
-      <h1 className="text-4xl font-bold text-gray-900">XPayments for Enterprise</h1>
+      <h1 className="text-4xl font-bold text-gray-900">PayHunt for Enterprise</h1>
       <p className="mt-6 max-w-3xl text-lg text-gray-600">
         Scalable payment solutions for marketplaces, platforms, and large enterprises.
       </p>
@@ -15,7 +15,7 @@ export default function EnterprisePage() {
           <h3 className="font-semibold text-gray-900">Platforms & Solutions</h3>
         </Link>
         <Link href="/enterprise/accept-paypal" className="rounded-xl border border-gray-200 p-6 hover:border-primary">
-          <h3 className="font-semibold text-gray-900">Accept XPayments</h3>
+          <h3 className="font-semibold text-gray-900">Accept PayHunt</h3>
         </Link>
         <Link href="/enterprise/make-payments" className="rounded-xl border border-gray-200 p-6 hover:border-primary">
           <h3 className="font-semibold text-gray-900">Make Payments</h3>

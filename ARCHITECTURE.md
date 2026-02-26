@@ -1,6 +1,6 @@
-# X payments — Project Architecture
+# PayHunt — Project Architecture
 
-> **Concept:** A payment platform website with **XPayments's visual design** (clean, trustworthy, professional) and **XPayments content** (B2B payments OS, UPI, checkout solutions, developer-centric).
+> **Concept:** A payment platform website with **PayHunt's visual design** (clean, trustworthy, professional) and **PayHunt content** (B2B payments OS, UPI, checkout solutions, developer-centric).
 
 ---
 
@@ -8,9 +8,9 @@
 
 | Aspect | Details |
 |--------|---------|
-| **Name** | XPayments |
-| **Purpose** | B2B payment solutions platform (XPayments) |
-| **Visual Style** | XPayments-inspired (clean, blue-primary, professional trust) |
+| **Name** | PayHunt |
+| **Purpose** | B2B payment solutions platform (PayHunt) |
+| **Visual Style** | PayHunt-inspired (clean, blue-primary, professional trust) |
 | **Content Focus** | Payment APIs, UPI stack, checkout solutions, developer tools |
 
 ---
@@ -71,7 +71,7 @@ Landing Page
 ## 5. Folder Structure
 
 ```
-XPayments/
+PayHunt/
 ├── public/
 │   ├── images/
 │   ├── icons/
@@ -122,7 +122,7 @@ XPayments/
 
 ---
 
-## 6. Content Structure (XPayments Style)
+## 6. Content Structure (PayHunt Style)
 
 ### 6.1 Products Section
 
@@ -133,7 +133,7 @@ XPayments/
 | **Affordability** | HyperCredit (Merchants, Lenders) |
 | **Customer Experience** | QuickPay, Retry, Native OTP, TPV |
 
-### 6.2 Key Messaging (XPayments)
+### 6.2 Key Messaging (PayHunt)
 
 - **Tagline:** "Global Payments Operating System"
 - **Value props:** Superior UX, Higher conversions, Minimal payment operations
@@ -148,11 +148,11 @@ XPayments/
 
 ---
 
-## 7. Design System (XPayments-Inspired)
+## 7. Design System (PayHunt-Inspired)
 
 | Element | Specification |
 |---------|---------------|
-| **Primary Color** | XPayments blue `#003087` or `#0070ba` |
+| **Primary Color** | PayHunt blue `#003087` or `#0070ba` |
 | **Secondary** | Dark navy, light gray backgrounds |
 | **Typography** | Clean sans-serif (Inter, Source Sans Pro, or similar) |
 | **Layout** | Generous whitespace, clear hierarchy |
@@ -218,4 +218,4 @@ vercel
 
 ---
 
-*Architecture for XPayments — XPayments look and content.*
+*Architecture for PayHunt — PayHunt look and content.*

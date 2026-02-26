@@ -22,24 +22,16 @@ export default function DeveloperSection() {
 
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-gray-900 via-slate-900 to-gray-900 py-24 md:py-32">
-      {/* Subtle grid */}
-      <div 
-        className="absolute inset-0 opacity-[0.03]"
-        style={{
-          backgroundImage: `linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)`,
-          backgroundSize: "40px 40px",
-        }}
-      />
       <div className="relative mx-auto max-w-7xl px-6">
         <p className="text-center text-sm font-semibold uppercase tracking-wider text-primary-light">
-          For developers, by developers — XPayments
+          For developers, by developers — PayHunt
         </p>
         <h2 className="mt-4 text-center text-3xl font-bold text-white md:text-4xl">
           Composable abstractions
         </h2>
         <p className="mx-auto mt-6 max-w-2xl text-center text-gray-400">
           Our stack provides composable, robust abstractions. Domain Specific Languages allow 
-          you to write business logic like a narrative—powered by XPayments.
+          you to write business logic like a narrative—powered by PayHunt.
         </p>
         <div
           ref={sectionRef}
@@ -73,12 +65,12 @@ paymentsCheckoutsDSL user =
           <div>
             <h3 className="text-2xl font-bold text-white">FRP & DSL</h3>
             <p className="mt-6 text-gray-400">
-              XPayments stack provides composable, robust abstractions. Domain Specific Languages 
+              PayHunt stack provides composable, robust abstractions. Domain Specific Languages 
               allow you to write business logic like a narrative.
             </p>
             <p className="mt-4 text-gray-400">
               From seamless checkouts to payment orchestration—everything built for scale and 
-              developer happiness with XPayments.
+              developer happiness with PayHunt.
             </p>
             <Link
               href="/docs"

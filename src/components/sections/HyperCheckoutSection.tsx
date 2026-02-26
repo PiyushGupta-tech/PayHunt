@@ -22,15 +22,6 @@ export default function HyperCheckoutSection() {
 
   return (
     <section className="relative overflow-hidden bg-gray-900 py-24 md:py-32">
-      {/* Grid pattern */}
-      <div 
-        className="absolute inset-0 opacity-[0.05]"
-        style={{
-          backgroundImage: `linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)`,
-          backgroundSize: "40px 40px",
-        }}
-      />
-
       <div
         ref={sectionRef}
         className="relative mx-auto max-w-7xl px-6 text-center transition-all duration-700 ease-out"
@@ -45,7 +36,7 @@ export default function HyperCheckoutSection() {
           </span>
         </div>
         <h2 className="text-4xl font-bold text-white md:text-5xl lg:text-6xl">
-          XPayments HyperCheckout
+          PayHunt HyperCheckout
         </h2>
         <p className="mx-auto mt-6 max-w-2xl text-lg text-gray-400">
           HyperCheckout combines the power of native checkout experiences, robust payment 

@@ -64,7 +64,7 @@ const moreResources = {
     },
     {
       title: "3DS 2.0 Protocol for Card Payments",
-      desc: "Overview of 3DS 2.0 Protocol Readiness for card transactions across XPayments' Partner Ecosystem.",
+      desc: "Overview of 3DS 2.0 Protocol Readiness for card transactions across PayHunt' Partner Ecosystem.",
       href: "/docs",
     },
     {
@@ -101,7 +101,7 @@ const moreResources = {
     },
     {
       title: "Dynamic Routing",
-      desc: "Optimize gateway selection with XPayments' dynamic routing. Boost success rates and conversions by considering gateway performance, health and costs.",
+      desc: "Optimize gateway selection with PayHunt' dynamic routing. Boost success rates and conversions by considering gateway performance, health and costs.",
       href: "/docs",
     },
   ],
@@ -139,7 +139,7 @@ const paymentSuiteV2 = [
 ];
 
 const nextGenCards = [
-  { title: "XPayments Native OTP", desc: "Frictionless OTP flow, powered natively by XPayments", href: "/products/customer-experience/native-otp" },
+  { title: "PayHunt Native OTP", desc: "Frictionless OTP flow, powered natively by PayHunt", href: "/products/customer-experience/native-otp" },
   { title: "CVV Less Payments", desc: "Enable safe, secure 1-click payments for your customers", href: "/products/customer-experience/quickpay" },
   { title: "Tap & Pay", desc: "Contactless card payments using NFC, offering fast and secure transactions", href: "/docs" },
   { title: "C2P with Passkeys", desc: "A passkey secured card authentication payment solution for online checkout experience", href: "/docs" },
@@ -185,13 +185,13 @@ export default function BlogPage() {
                 Build Fast & Secure Payments
               </h1>
               <p className="mt-6 text-lg text-gray-600">
-                All the guides & references you&apos;ll need to integrate and build with XPayments
+                All the guides & references you&apos;ll need to integrate and build with PayHunt
               </p>
               <Link
                 href="/docs"
                 className="mt-8 inline-flex rounded-lg bg-primary px-8 py-3.5 font-semibold text-white hover:bg-primary-dark transition-colors"
               >
-                Integrate XPayments Checkout
+                Integrate PayHunt Checkout
               </Link>
             </div>
             <div className="flex h-48 w-64 flex-shrink-0 items-center justify-center rounded-xl border border-gray-200 bg-white/80 p-6 shadow-sm">

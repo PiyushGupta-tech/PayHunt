@@ -1,12 +1,12 @@
-# XPayments
+# PayHunt
 
-A payment platform website for **X payments** — B2B payment solutions, UPI stack, and checkout experiences.
+A payment platform website for **PayHunt** — B2B payment solutions, UPI stack, and checkout experiences.
 
 ---
 
 ## Overview
 
-XPayments is a modern web platform showcasing payment solutions for businesses: native checkouts, UPI integration, payouts, and developer-friendly APIs. The design follows XPayments's clean, trustworthy aesthetic with a focus on enterprise payment infrastructure.
+PayHunt is a modern web platform showcasing payment solutions for businesses: native checkouts, UPI integration, payouts, and developer-friendly APIs. The design follows PayHunt's clean, trustworthy aesthetic with a focus on enterprise payment infrastructure.
 
 ---
 
@@ -29,7 +29,7 @@ XPayments is a modern web platform showcasing payment solutions for businesses: 
 
 ```bash
 # Clone or navigate to the project
-cd "XPayments"
+cd Pay_Hunt
 
 # Install dependencies
 npm install
@@ -83,7 +83,7 @@ vercel
 ## Project Structure
 
 ```
-XPayments/
+PayHunt/
 ├── src/
 │   ├── app/          # Pages & layouts
 │   ├── components/   # Reusable components

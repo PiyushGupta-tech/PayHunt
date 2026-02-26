@@ -5,23 +5,14 @@ import { footerLinks } from "@/lib/constants";
 export default function Footer() {
   return (
     <footer className="relative overflow-hidden bg-white text-gray-900">
-      {/* Subtle light gray grid pattern */}
-      <div
-        className="absolute inset-0 opacity-[0.4]"
-        style={{
-          backgroundImage: `linear-gradient(#e5e7eb 1px, transparent 1px), linear-gradient(90deg, #e5e7eb 1px, transparent 1px)`,
-          backgroundSize: "24px 24px",
-        }}
-      />
-
       <div className="relative mx-auto max-w-7xl px-6 py-16">
-        {/* Logo + columns row - XPayments style: logo left, nav columns right */}
+        {/* Logo + columns row - PayHunt */}
         <div className="flex flex-col gap-12 lg:flex-row lg:items-start lg:gap-16">
-          {/* Logo - XPayments image, larger & enhanced */}
+          {/* Logo - PayHunt */}
           <Link href="/" className="group flex-shrink-0 transition-all duration-200 hover:opacity-95 hover:scale-[1.02]">
             <Image
-              src="/logo.png?v=3"
-              alt="XPayments"
+              src="/logo.svg"
+              alt="PayHunt"
               width={210}
               height={64}
               quality={100}

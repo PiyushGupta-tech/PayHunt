@@ -9,7 +9,7 @@ import CTA from "@/components/sections/CTA";
 
 export default function Home() {
   return (
-    <>
+    <div className="flex flex-col gap-16">
       <Hero />
       <TrustedBy />
       <Products />
@@ -18,6 +18,6 @@ export default function Home() {
       <DeveloperSection />
       <Testimonials />
       <CTA />
-    </>
+    </div>
   );
 }
